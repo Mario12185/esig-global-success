@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESIG GLOBAL SUCCESS - MUSIQUE</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- VIDÉO D'ARRIÈRE-PLAN -->
+    <video autoplay muted loop id="bg-video">
+        <source src="video.mp4" type="video/mp4">
+        Votre navigateur ne supporte pas la vidéo.
+    </video>
+    <div class="overlay"></div>
+
+    <!-- LOGO EN HAUT À GAUCHE -->
+    <div class="top-bar">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/JavaScript-logo.png/600px-JavaScript-logo.png" alt="Test Logo" class="logo">
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>ESIG GLOBAL SUCCESS</h1>
+            <h2>Filière Musique & Ingénierie Culturelle</h2>
+            <p class="subtitle">Plateforme de formation modulaire professionnelle</p>
+        </header>
+
+        <!-- Navigation Principale (3 Degrés) -->
+        <nav class="main-nav">
+            <button class="nav-btn" onclick="showSection('degree1', this)">🎵 1er Degré</button>
+            <button class="nav-btn" onclick="showSection('degree2', this)">🎼 2ème Degré</button>
+            <button class="nav-btn" onclick="showSection('degree3', this)">🎻 3ème Degré</button>
+        </nav>
+
+        <!-- Navigation des 5 Spécialités -->
+        <div class="specialties-reserved">
+            <h3>🎯 Spécialités (Cycle Supérieur)</h3>
+            <div class="spec-grid">
+                <button class="spec-btn" onclick="showSection('spec1', this)">🎹 Pratiques Musicales</button>
+                <button class="spec-btn" onclick="showSection('spec2', this)">🎷 Pratiques Instrumentales</button>
+                <button class="spec-btn" onclick="showSection('spec3', this)">🎬 Musique et Communication</button>
+                <button class="spec-btn" onclick="showSection('spec4', this)">📊 Musique et Gestion Manageriale</button>
+                <button class="spec-btn active" onclick="showSection('spec5', this)">🎼 Technique Musicale</button>
+            </div>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- CONTENU : 1er DEGRÉ                          -->
+        <!-- ============================================ -->
+        <section id="degree1" class="degree-section">
+            <h3>Structure Modulaire 1er Degré</h3>
+            <div class="block">
+                <h4>BLOC A : PRATIQUE MUSICALE FONDAMENTALE (180h - Niveau post-3ème)</h4>
+                <div class="table-responsive">
+                    <table>
+                        <thead><tr><th>Module</th><th>COURS</th><th>Prérequis</th><th>Évaluation</th><th>Durée</th></tr></thead>
+                        <tbody>
+                            <tr><td>A1</td><td>Solfège écrit/oral (Notes rythmées DO/SOL/FA M, syncopes)</td><td>3ème EDM</td><td>Dictée + lecture à vue flûte</td><td>40h</td></tr>
+                            <tr><td>A2</td><td>Harmonie/Chant (Cadences parfaites, chœur 3 voix togolais)</td><td>A1</td><td>Direction chœur + analyse</td><td>30h</td></tr>
+                            <tr><td>A3</td><td>Instrumentation (Flûte orchestre + percussions Ewe)</td><td>A1+A2</td><td>Arrangement 4 musiciens</td><td>40h</td></tr>
+                            <tr><td>A4</td><td>Instrument principal (Flûte niveau 4 concours région)</td><td>Aucun</td><td>Solo 8 min + œuvre imposée</td><td>50h</td></tr>
+                            <tr><td>A5</td><td>Pratique collective (Orchestre école 8-12 musiciens)</td><td>A4+A3</td><td>Concert public intermédiaire</td><td>20h</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="block">
+                <h4>BLOC B : CULTURE ET ANALYSE MUSICALE (120h - Parallèle au Bloc A)</h4>
+                <div class="table-responsive">
+                    <table>
+                        <thead><tr><th>Module</th><th>COURS</th><th>Prérequis</th><th>Évaluation</th><th>Durée</th></tr></thead>
+                        <tbody>
+                            <tr><td>B1</td><td>Histoire/Éducation (Répertoires togolais 1900-2026)</td><td>Aucun</td><td>Dossier iconographie 20 pages</td><td>30h</td></tr>
+                            <tr><td>B2</td><td>Musicologie (Analyse polyphonies Akyé/Ewe)</td><td>B1</td><td>Mémoire 15 pages + restitution</td><td>40h</td></tr>
+                            <tr><td>B3</td><td>Écoute/Analyse (High life vs classique adapté)</td><td>Aucun</td><td>Contrat critique 5 œuvres</td><td>30h</td></tr>
+                            <tr><td>B4</td><td>Technique expression (Médiation culturelle école publique)</td><td>B3</td><td>Atelier animation 2h filmé</td><td>20h</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="block">
+                <h4>BLOC C : COMPÉTENCES PROFESSIONNELLES (100h - Après Blocs A+B)</h4>
+                <div class="table-responsive">
+                    <table>
+                        <thead><tr><th>Module</th><th>COURS</th><th>Prérequis</th><th>Évaluation</th><th>Durée</th></tr></thead>
+                        <tbody>
+                            <tr><td>C1</td><td>Entreprenariat (Business plan animation musicale)</td><td>Blocs A+B</td><td>Projet rentable 10k FCFA</td><td>30h</td></tr>
+                            <tr><td>C2</td><td>Comptabilité (Gestion TVA + sponsoring togolais)</td><td>C1</td><td>Bilan comptable certifié</td><td>20h</td></tr>
+                            <tr><td>C3</td><td>Gestion projets (Festival école 4h scène)</td><td>C1+C2</td><td>Production complète documentée</td><td>50h</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- CONTENU : 2ème DEGRÉ                         -->
+        <!-- ============================================ -->
+        <section id="degree2" class="degree-section">
+            <h3>Structure Modulaire 2ème Degré</h3>
+            <div class="block">
+                <h4>BLOC A : MAÎTRISE TECHNIQUE PROFESSIONNELLE (250h)</h4>
+                <div class="table-responsive">
+                    <table>
+                        <thead><tr><th>Module</th><th>COURS</th><th>Prérequis</th><th>Évaluation</th><th>Durée</th></tr></thead>
+                        <tbody>
+                            <tr><td>A6</td><td>Contrepoint avancé (Imitations 3-4 voix + fugue simple)</td><td>A1+A2 (1er deg)</td><td>Fugue flûte/orchestre 12 min</td><td>50h</td></tr>
+                            <tr><td>A7</td><td>Orchestration pro (Arrangements 12-16 instruments togolais)</td><td>A3+A5</td><td>Partition orchestre école</td><td>60h</td></tr>
+                            <tr><td>A8</td><td>Flûte virtuose (Niveau 6 conservatoire + contemporain)</td><td>A4</td><td>Concerto soliste 15 min</td><td>60h</td></tr>
+                            <tr><td>A9</td><td>Direction orchestre (Chef 15-20 musiciens + partitions complexes)</td><td>A7+A8</td><td>Concert public symphonique</td><td>50h</td></tr>
+                            <tr><td>A10</td><td>Studio recording (Enregistrement multipiste + mixage pro)</td><td>A7</td><td>Album 5 titres masterisé</td><td>30h</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="block">
+                <h4>BLOC B : EXPERTISE CULTURELLE ET ANALYTIQUE (180h)</h4>
+                <div class="table-responsive">
+                    <table>
+                        <thead><tr><th>Module</th><th>COURS</th><th>Prérequis</th><th>Évaluation</th><th>Durée</th></tr></thead>
+                        <tbody>
+                            <tr><td>B5</td><td>Musiques togolaises (Répertoire Ewe/Akyé 1900-2026)</td><td>B1+B2</td><td>Conférence publique 45 min</td><td>40h</td></tr>
+                            <tr><td>B6</td><td>Analyse stylistique (Baroque/jazz/world comparé)</td><td>B3</td><td>Mémoire 30 pages + oral jury</td><td>50h</td></tr>
+                            <tr><td>B7</td><td>Composition originale (Œuvres commandées 15-20 min)</td><td>A6+B6</td><td>Première publique documentée</td><td>50h</td></tr>
+                            <tr><td>B8</td><td>Médiation pro (Masterclass conservatoires + festivals)</td><td>B4</td><td>Formation 20 élèves filmée</td><td>40h</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="block">
+                <h4>BLOC C : DIRECTION ARTISTIQUE ET GESTION (220h)</h4>
+                <div class="table-responsive">
+                    <table>
+                        <thead><tr><th>Module</th><th>COURS</th><th>Prérequis</th><th>Évaluation</th><th>Durée</th></tr></thead>
+                        <tbody>
+                            <tr><td>C4</td><td>Production festival (Événement 2 jours + régie complète)</td><td>A9+B7</td><td>Festival école rentable</td><td>70h</td></tr>
+                            <tr><td>C5</td><td>Entreprise culturelle (SARL artistique + fiscalité togolaise)</td><td>C1</td><td>Société immatriculée + CA</td><td>50h</td></tr>
+                            <tr><td>C6</td><td>Direction technique (Régie son/lumière 24 pistes)</td><td>A10+C4</td><td>Contrat régie pro Lomé</td><td>60h</td></tr>
+                            <tr><td>C7</td><td>Réseau international (Coproductions Ghana/Bénin)</td><td>C5</td><td>Contrat export 1 œuvre</td><td>40h</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- CONTENU : 3ème DEGRÉ                         -->
+        <!-- ============================================ -->
+        <section id="degree3" class="degree-section">
+            <h3>Structure Modulaire 3ème Degré</h3>
+            <div class="block">
+                <h4>BLOC A : EXCELLENCE TECHNIQUE ET CRÉATION (320h)</h4>
+                <div class="table-responsive">
+                    <table>
+                        <thead><tr><th>Module</th><th>COURS</th><th>Prérequis</th><th>Évaluation</th><th>Durée</th></tr></thead>
+                        <tbody>
+                            <tr><td>A11</td><td>Contrepoint complexe (Fugue 4 voix + canon + ricercare)</td><td>A6 (2ème deg)</td><td>Œuvre polyphonique 20 min</td><td>70h</td></tr>
+                            <tr><td>A12</td><td>Orchestration symphonique (30+ instruments + synthèse)</td><td>A7</td><td>Symphonie togolaise 25 min</td><td>80h</td></tr>
+                            <tr><td>A13</td><td>Flûte concertiste (Niveau DEM conservatoire)</td><td>A8</td><td>Concerto international jury</td><td>70h</td></tr>
+                            <tr><td>A14</td><td>Direction symphonique (Orchestre 30-50 musiciens + opéra)</td><td>A9+A12</td><td>Opéra-scène 40 min direction</td><td>60h</td></tr>
+                            <tr><td>A15</td><td>Composition électroacoustique (Musique mixte + spatialisation)</td><td>A10+B7</td><td>Installation sonore immersive</td><td>40h</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="block">
+                <h4>BLOC B : MAÎTRISE CULTURELLE STRATÉGIQUE (220h)</h4>
+                <div class="table-responsive">
+                    <table>
+                        <thead><tr><th>Module</th><th>COURS</th><th>Prérequis</th><th>Évaluation</th><th>Durée</th></tr></thead>
+                        <tbody>
+                            <tr><td>B9</td><td>Musiques africaines avancées (Orchestration Ewe/panafricains)</td><td>B5</td><td>Conférence académique 1h</td><td>50h</td></tr>
+                            <tr><td>B10</td><td>Analyse post-tonale (Sérialisme/minimalisme/world)</td><td>B6</td><td>Thèse 50 pages + soutenance</td><td>70h</td></tr>
+                            <tr><td>B11</td><td>Composition majeure (Œuvre commandée nationale 30 min)</td><td>A11+B10</td><td>Création mondiale première</td><td>60h</td></tr>
+                            <tr><td>B12</td><td>Production discographique (Album complet + distribution)</td><td>B8</td><td>Disque 12 titres Spotify</td><td>40h</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="block">
+                <h4>BLOC C : LEADERSHIP CULTUREL EXÉCUTIF (300h)</h4>
+                <div class="table-responsive">
+                    <table>
+                        <thead><tr><th>Module</th><th>COURS</th><th>Prérequis</th><th>Évaluation</th><th>Durée</th></tr></thead>
+                        <tbody>
+                            <tr><td>C8</td><td>Festivals internationaux (Événement 5 jours + TV panafricaine)</td><td>C4+A14</td><td>Festival rentable 100k€+</td><td>100h</td></tr>
+                            <tr><td>C9</td><td>Direction établissement (Conservatoire/festival permanent)</td><td>C5</td><td>Dossier direction institution</td><td>70h</td></tr>
+                            <tr><td>C10</td><td>Production TV/radio (Captation multicam + diffusion)</td><td>C6+B12</td><td>Émission nationale 52 min</td><td>80h</td></tr>
+                            <tr><td>C11</td><td>Réseau Afrique/Europe (Coproductions internationales)</td><td>C7</td><td>Contrat export 3 albums</td><td>50h</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- CONTENU : SPÉCIALITÉ 1 - PRATIQUES MUSICALES -->
+        <!-- ============================================ -->
+        <section id="spec1" class="specialty-section">
+            <div class="specialty-header">
+                <h3>🎹 SPÉCIALITÉ : PRATIQUES MUSICALES</h3>
+                <p><strong>Certification Artistique série Musicale - Cycle Supérieur</strong></p>
+                <p>Formation professionnalisante post-3ème degré, capitalisable par UE selon disponibilité/niveau/besoins pros. Évaluation par compétences, prérequis logiques, format "Année modulaire spécialisée".</p>
+            </div>
+            <div class="block">
+                <h4>UE1 : MUSIQUE ENSEIGNEMENT FONDAMENTAL (320h - Cœur technique)</h4>
+                <div class="table-responsive">
+                    <table>
+                        <thead><tr><th>Module</th><th>COURS</th><th>Prérequis</th><th>Évaluation</th><th>Durée</th><th>Niveau cible</th></tr></thead>
+                        <tbody>
+                            <tr><td>UE1-A</td><td>Direction chorale et orchestre</td><td>2ème degré A9</td><td>Concert public chœur 20 choristes + orchestre 15 musiciens</td><td>80h</td><td><span class="niveau-badge">Chef permanent</span></td></tr>
+                            <tr><td>UE1-B</td><td>Instrumentation et orchestration</td><td>UE1-A</td><td>Symphonie togolaise 4 mouvements 25 min</td><td>70h</td><td><span class="niveau-badge">Arrangeur pro</span></td></tr>
+                            <tr><td>UE1-C</td><td>Technique de composition</td><td>UE1-B</td><td>Œuvre commandée 20 min + partition éditable</td><td>60h</td><td><span class="niveau-badge">Compositeur</span></td></tr>
+                            <tr><td>UE1-D</td><td>Technique d'interprétation</td><td>UE1-A</td><td>Concerto flûte niveau DEM + récital 40 min</td><td>60h</td><td><span class="niveau-badge">Soliste concertiste</span></td></tr>
+                            <tr><td>UE1-E</td><td>Technique d'improvisation</td><td>UE1-D</td><td>Jam session 25 min + direction impro orchestre</td><td>50h</td><td><span class="niveau-badge">Improvisateur scénique</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="block">
+                <h4>UE2 : MUSIQUE ENSEIGNEMENT FONDAMENTAL (160h - Spécialisation culturelle)</h4>
+                <div class="table-responsive">
+                    <table>
+                        <thead><tr><th>Module</th><th>COURS</th><th>Prérequis</th><th>Évaluation</th><th>Durée</th><th>Niveau cible</th></tr></thead>
+                        <tbody>
+                            <tr><td>UE2-A</td><td>Musique contemporaine Africaine</td><td>UE1-C</td><td>Analyse 10 œuvres + arrangement fusion 15 min</td><td>80h</td><td><span class="niveau-badge">Expert panafricain</span></td></tr>
+                            <tr><td>UE2-B</td><td>Musique Traditionnelle et contemporaine togolaise</td><td>UE2-A</td><td>Opéra Ewe 30 min + masterclass publique</td><td>80h</td><td><span class="niveau-badge">Autorité nationale</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="block">
+                <h4>UE3 : MUSIQUE ENSEIGNEMENT TRANSVERSAL (180h - Compétences pros)</h4>
+                <div class="table-responsive">
+                    <table>
+                        <thead><tr><th>Module</th><th>COURS</th><th>Prérequis</th><th>Évaluation</th><th>Durée</th><th>Niveau cible</th></tr></thead>
+                        <tbody>
+                            <tr><td>UE3-A</td><td>Entreprenariat</td><td>UE1-C</td><td>SARL musicale + CA 1er an 20M FCFA</td><td>60h</td><td><span class="niveau-badge">Entrepreneur culturel</span></td></tr>
+                            <tr><td>UE3-B</td><td>Stratégie de promotion des produits musicaux</td><td>UE3-A</td><td>Album 10 titres + 10k streams Spotify</td><td>60h</td><td><span class="niveau-badge">Manager artistique</span></td></tr>
+                            <tr><td>UE3-C</td><td>Droits de la propriété intellectuelle</td><td>UE3-B</td><td>Contrats édition BUTODRA + 3 œuvres déposées</td><td>60h</td><td><span class="niveau-badge">Producteur indépendant</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="block">
+                <h4>UE4 : MUSIQUE ENSEIGNEMENT GÉNÉRAL (100h - Synthèse créative)</h4>
+                <div class="table-responsive">
+                    <table>
+                        <thead><tr><th>Module</th><th>COURS</th><th>Prérequis</th><th>Évaluation</th><th>Durée</th><th>Niveau cible</th></tr></thead>
+                        <tbody>
+                            <tr><td>UE4-A</td><td>Méthodologie de la création</td><td>Toutes UE1-3</td><td>Portfolio 25 œuvres + mémoire création 50p</td><td>100h</td><td><span class="niveau-badge">Créateur complet</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- CONTENU : SPÉCIALITÉ 2 - PRATIQUES INSTRUMENTALES -->
+        <!-- ============================================ -->
+        <section id="spec2" class="specialty-section">
+            <div class="specialty-header">
+                <h3>🎷 SPÉCIALITÉ : PRATIQUES INSTRUMENTALES</h3>
+                <p><strong>Certification Artistique série Musicale - Cycle Supérieur</strong></p>
+                <p>Formation professionnalisante post-2ème degré pour virtuoses instrumentaux, capitalisable par UE selon disponibilité/niveau/besoins pros. Flûte prioritaire + instruments africains, format "Année modulaire spécialisée".</p>
+            </div>
+            <div class="block">
+                <h4>UE1 : MUSIQUE ENSEIGNEMENT FONDAMENTAL (380h - Excellence instrumentale)</h4>
+                <div class="table-responsive">
+                    <table>
+                        <thead><tr><th>Module</th><th>COURS</th><th>Prérequis</th><th>Évaluation</th><th>Durée</th><th>Niveau cible</th></tr></thead>
+                        <tbody>
+                            <tr><td>UE1-A</td><td>Instrument occidental ou africain</td><td>A8 2ème degré</td><td>Flûte niveau DEM + balafon pro (concerto 20 min)</td><td>100h</td><td><span class="niveau-badge">Virtuose international</span></td></tr>
+                            <tr><td>UE1-B</td><td>Instrument accompagnement</td><td>UE1-A</td><td>Djembé/xylophone + harmonie flûte (accompagnement 15 min)</td><td>80h</td><td><span class="niveau-badge">Accompagnateur orchestre</span></td></tr>
+                            <tr><td>UE1-C</td><td>Pratique musicale collective</td><td>UE1-A/B</td><td>Orchestre 20 musiciens + soliste flûte (concert 45 min)</td><td>80h</td><td><span class="niveau-badge">Chef d'ensemble</span></td></tr>
+                            <tr><td>UE1-D</td><td>Technique de transcription</td><td>UE1-C</td><td>5 pièces togolaises transcrites + orchestre école</td><td>60h</td><td><span class="niveau-badge">Transcripteur pro</span></td></tr>
+                            <tr><td>UE1-E</td><td>Technique d'interprétation</td><td>UE1-A</td><td>Récital flûte 60 min (baroque/contemporain togolais)</td><td>60h</td><td><span class="niveau-badge">Interprète complet</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="block">
+                <h4>UE2 : MUSIQUE ENSEIGNEMENT FONDAMENTAL (160h - Répertoires spécialisés)</h4>
+                <div class="table-responsive">
+                    <table>
+                        <thead><tr><th>Module</th><th>COURS</th><th>Prérequis</th><th>Évaluation</th><th>Durée</th><th>Niveau cible</th></tr></thead>
+                        <tbody>
+                            <tr><td>UE2-A</td><td>Musique contemporaine Africaine</td><td>UE1-E</td><td>Arrangement high life/jazz mandingue (orchestre 15 min)</td><td>80h</td><td><span class="niveau-badge">Spécialiste fusion</span></td></tr>
+                            <tr><td>UE2-B</td><td>Musique traditionnelle et contemporaine togolaise</td><td>UE2-A</td><td>Concerto Ewe flûte + balafon (première publique)</td><td>80h</td><td><span class="niveau-badge">Autorité instrumentale togolaise</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="block">
+                <h4>UE3 : MUSIQUE ENSEIGNEMENT TRANSVERSAL (220h - Business instrumental)</h4>
+                <div class="table-responsive">
+                    <table>
+                        <thead><tr><th>Module</th><th>COURS</th><th>Prérequis</th><th>Évaluation</th><th>Durée</th><th>Niveau cible</th></tr></thead>
+                        <tbody>
+                            <tr><td>UE3-A</td><td>Entreprenariat</td><td>UE1-C</td><td>Micro-entreprise concerts flûte + CA 15M FCFA</td><td>50h</td><td><span class="niveau-badge">Entrepreneur solo</span></td></tr>
+                            <tr><td>UE3-B</td><td>Gestion et comptabilité</td><td>UE3-A</td><td>Bilan certifié + sponsoring 5 concerts</td><td>50h</td><td><span class="niveau-badge">Manager indépendant</span></td></tr>
+                            <tr><td>UE3-C</td><td>Stratégies de promotion</td><td>UE3-B</td><td>5k streams Spotify + tournée 8 dates</td><td>60h</td><td><span class="niveau-badge">Promoteur digital</span></td></tr>
+                            <tr><td>UE3-D</td><td>Droits propriété intellectuelle</td><td>UE3-C</td><td>3 œuvres déposées BUBEDRA + contrats édition</td><td>60h</td><td><span class="niveau-badge">Producteur instrumental</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="block">
+                <h4>UE4 : MUSIQUE ENSEIGNEMENT GÉNÉRAL (100h - Synthèse virtuose)</h4>
+                <div class="table-responsive">
+                    <table>
+                        <thead><tr><th>Module</th><th>COURS</th><th>Prérequis</th><th>Évaluation</th><th>Durée</th><th>Niveau cible</th></tr></thead>
+                        <tbody>
+                            <tr><td>UE4-A</td><td>Méthodologie de la création</td><td>UE1+UE2</td><td>Portfolio 30 interprétations + mémoire 40p</td><td>100h</td><td><span class="niveau-badge">Maître Instrumental Togolais</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- CONTENU : SPÉCIALITÉ 3 - MUSIQUE ET COMMUNICATION -->
+        <!-- ============================================ -->
+        <section id="spec3" class="specialty-section">
+            <div class="specialty-header">
+                <h3>🎬 SPÉCIALITÉ : MUSIQUE ET COMMUNICATION</h3>
+                <p><strong>Certification Artistique série Musicale - Cycle Supérieur</strong></p>
+                <p>Formation professionnalisante post-2ème degré pour techniciens audiovisuels musicaux togolais, capitalisable par UE selon besoins pros. Régie complète + production multimédia, format "Année modulaire spécialisée".</p>
+            </div>
+            <div class="block">
+                <h4>UE1 : MUSIQUE ENSEIGNEMENT FONDAMENTAL (420h - Techniques audiovisuelles)</h4>
+                <div class="table-responsive">
+                    <table>
+                        <thead><tr><th>Module</th><th>COURS</th><th>Prérequis</th><th>Évaluation</th><th>Durée</th><th>Niveau cible</th></tr></thead>
+                        <tbody>
+                            <tr><td>UE1-A</td><td>Informatique</td><td>2ème degré A10</td><td>DAW Avid ProTools + plug-ins pros (mixage 24 pistes)</td><td>70h</td><td><span class="niveau-badge">Ingénieur son certifié</span></td></tr>
+                            <tr><td>UE1-B</td><td>Régie son et lumière</td><td>UE1-A</td><td>Console 32 pistes + grandMA2 (festival 4h)</td><td>100h</td><td><span class="niveau-badge">Régisseur FOH pro</span></td></tr>
+                            <tr><td>UE1-C</td><td>Maintenance et réparation</td><td>UE1-B</td><td>Réparation line array + banc test consoles</td><td>70h</td><td><span class="niveau-badge">Technicien maintenance</span></td></tr>
+                            <tr><td>UE1-D</td><td>Vidéographie musicale</td><td>UE1-A</td><td>Clip musical 4K flûte togolaise (montage Premiere)</td><td>80h</td><td><span class="niveau-badge">Réalisateur clips</span></td></tr>
+                            <tr><td>UE1-E</td><td>Internet et multimédia</td><td>UE1-D</td><td>Site web musicien + streaming live 4K</td><td>50h</td><td><span class="niveau-badge">Webmaster musical</span></td></tr>
+                            <tr><td>UE1-F</td><td>Technique d'animation audiovisuelle</td><td>UE1-B/D</td><td>Mapping vidéo concert + After Effects</td><td>50h</td><td><span class="niveau-badge">VJ professionnel</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="block">
+                <h4>UE2 : MUSIQUE ENSEIGNEMENT FONDAMENTAL (160h - Répertoires audiovisuels)</h4>
+                <div class="table-responsive">
+                    <table>
+                        <thead><tr><th>Module</th><th>COURS</th><th>Prérequis</th><th>Évaluation</th><th>Durée</th><th>Niveau cible</th></tr></thead>
+                        <tbody>
+                            <tr><td>UE2-A</td><td>Musique contemporaine Africaine</td><td>UE1-D</td><td>Clip high life/jazz fusion (4K + Dolby Atmos)</td><td>80h</td><td><span class="niveau-badge">Réalisateur panafricain</span></td></tr>
+                            <tr><td>UE2-B</td><td>Musique Traditionnelle et contemporaine togolaise</td><td>UE2-A</td><td>Captation concert Ewe 8 caméras + mix 5.1</td><td>80h</td><td><span class="niveau-badge">Expert audiovisuel togolais</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="block">
+                <h4>UE3 : MUSIQUE ENSEIGNEMENT TRANSVERSAL (220h - Business audiovisuel)</h4>
+                <div class="table-responsive">
+                    <table>
+                        <thead><tr><th>Module</th><th>COURS</th><th>Prérequis</th><th>Évaluation</th><th>Durée</th><th>Niveau cible</th></tr></thead>
+                        <tbody>
+                            <tr><td>UE3-A</td><td>Entreprenariat</td><td>UE1-B</td><td>SARL audiovisuelle + 5 contrats régie</td><td>50h</td><td><span class="niveau-badge">Producteur exécutif</span></td></tr>
+                            <tr><td>UE3-B</td><td>Gestion et comptabilité</td><td>UE3-A</td><td>Bilan 30M FCFA + sponsoring festivals</td><td>50h</td><td><span class="niveau-badge">Manager technique</span></td></tr>
+                            <tr><td>UE3-C</td><td>Stratégies de promotion</td><td>UE3-B</td><td>20k streams + campagne YouTube Ads</td><td>60h</td><td><span class="niveau-badge">Marketeur musical digital</span></td></tr>
+                            <tr><td>UE3-D</td><td>Droits propriété intellectuelle</td><td>UE3-C</td><td>Contrats SACEM/BUBEDRA + 5 clips déposés</td><td>60h</td><td><span class="niveau-badge">Producteur multimédia</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="block">
+                <h4>UE4 : MUSIQUE ENSEIGNEMENT GÉNÉRAL (100h - Synthèse communication)</h4>
+                <div class="table-responsive">
+                    <table>
+                        <thead><tr><th>Module</th><th>COURS</th><th>Prérequis</th><th>Évaluation</th><th>Durée</th><th>Niveau cible</th></tr></thead>
+                        <tbody>
+                            <tr><td>UE4-A</td><td>Méthodologie de la création</td><td>UE1+UE2</td><td>Portfolio audiovisuel 20 projets + mémoire 50p</td><td>100h</td><td><span class="niveau-badge">Maître Communication Musicale</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- CONTENU : SPÉCIALITÉ 4 - MUSIQUE ET GESTION MANAGERIALE -->
+        <!-- ============================================ -->
+        <section id="spec4" class="specialty-section">
+            <div class="specialty-header">
+                <h3>📊 SPÉCIALITÉ : MUSIQUE ET GESTION MANAGERIALE</h3>
+                <p><strong>Certification Artistique série Musicale - Cycle Supérieur</strong></p>
+                <p>Formation exécutive post-2ème degré pour directeurs artistiques managers, capitalisable par UE selon disponibilité/besoins pros. Management complet industrie musicale, format "Année modulaire spécialisée".</p>
+            </div>
+            <div class="block">
+                <h4>UE1 : MUSIQUE ENSEIGNEMENT FONDAMENTAL (350h - Management opérationnel)</h4>
+                <div class="table-responsive">
+                    <table>
+                        <thead><tr><th>Module</th><th>COURS</th><th>Prérequis</th><th>Évaluation</th><th>Durée</th><th>Niveau cible</th></tr></thead>
+                        <tbody>
+                            <tr><td>UE1-A</td><td>Administration et législation du spectacle</td><td>2ème degré C5</td><td>Contrat festival homologué ministère + 5 autorisations</td><td>80h</td><td><span class="niveau-badge">Producteur exécutif</span></td></tr>
+                            <tr><td>UE1-B</td><td>Technique d'édition de partition</td><td>UE1-A</td><td>10 partitions éditées Finale/Sibelius + dépôt BUBEDRA</td><td>70h</td><td><span class="niveau-badge">Éditeur musical pro</span></td></tr>
+                            <tr><td>UE1-C</td><td>Stratégie de diffusion, distribution et vente</td><td>UE1-B</td><td>Album 12 titres + distribution 5 pays (CD/vinyle/digital)</td><td>80h</td><td><span class="niveau-badge">Distributeur international</span></td></tr>
+                            <tr><td>UE1-D</td><td>Stratégie de gestion des commandes et des stocks</td><td>UE1-C</td><td>Logistique 500 partitions/CD + gestion stocks Lomé</td><td>70h</td><td><span class="niveau-badge">Logisticien culturel</span></td></tr>
+                            <tr><td>UE1-E</td><td>Ensemble</td><td>UE1-A</td><td>Production concert 25 musiciens + billetterie 500 places</td><td>50h</td><td><span class="niveau-badge">Manager de production</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="block">
+                <h4>UE2 : MUSIQUE ENSEIGNEMENT FONDAMENTAL (160h - Catalogue managérial)</h4>
+                <div class="table-responsive">
+                    <table>
+                        <thead><tr><th>Module</th><th>COURS</th><th>Prérequis</th><th>Évaluation</th><th>Durée</th><th>Niveau cible</th></tr></thead>
+                        <tbody>
+                            <tr><td>UE2-A</td><td>Musique contemporaine Africaine</td><td>UE1-C</td><td>Catalogue 20 œuvres high life/jazz + contrats 5 artistes</td><td>80h</td><td><span class="niveau-badge">Label manager panafricain</span></td></tr>
+                            <tr><td>UE2-B</td><td>Musique Traditionnelle et contemporaine togolaise</td><td>UE2-A</td><td>Label Ewe 15 artistes + 3 albums distribués nationalement</td><td>80h</td><td><span class="niveau-badge">Directeur label togolais</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="block">
+                <h4>UE3 : MUSIQUE ENSEIGNEMENT TRANSVERSAL (220h - Stratégie entrepreneuriale)</h4>
+                <div class="table-responsive">
+                    <table>
+                        <thead><tr><th>Module</th><th>COURS</th><th>Prérequis</th><th>Évaluation</th><th>Durée</th><th>Niveau cible</th></tr></thead>
+                        <tbody>
+                            <tr><td>UE3-A</td><td>Entreprenariat</td><td>UE1-E</td><td>SARL édition/distribution + CA annuel 50M FCFA</td><td>50h</td><td><span class="niveau-badge">PDG entreprise culturelle</span></td></tr>
+                            <tr><td>UE3-B</td><td>Gestion et comptabilité</td><td>UE3-A</td><td>Bilan certifié + business plan 100M FCFA + 3 ans</td><td>50h</td><td><span class="niveau-badge">Directeur financier arts</span></td></tr>
+                            <tr><td>UE3-C</td><td>Stratégies de promotion</td><td>UE3-B</td><td>Campagne 50k streams + partenariats radios/TV togolaises</td><td>60h</td><td><span class="niveau-badge">Directeur marketing musical</span></td></tr>
+                            <tr><td>UE3-D</td><td>Droits propriété intellectuelle</td><td>UE3-C</td><td>20 œuvres éditées + contrats SACEM/BUBEDRA/DRAM</td><td>60h</td><td><span class="niveau-badge">Directeur juridique musical</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="block">
+                <h4>UE4 : MUSIQUE ENSEIGNEMENT GÉNÉRAL (100h - Vision stratégique)</h4>
+                <div class="table-responsive">
+                    <table>
+                        <thead><tr><th>Module</th><th>COURS</th><th>Prérequis</th><th>Évaluation</th><th>Durée</th><th>Niveau cible</th></tr></thead>
+                        <tbody>
+                            <tr><td>UE4-A</td><td>Méthodologie de la création</td><td>UE1+UE2+UE3</td><td>Stratégie label 5 ans + 50 artistes + mémoire 60p</td><td>100h</td><td><span class="niveau-badge">Maître Management Musical</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- CONTENU : SPÉCIALITÉ 5 - TECHNIQUE MUSICALE  -->
+        <!-- ============================================ -->
+        <section id="spec5" class="specialty-section active">
+            <div class="specialty-header">
+                <h3>🎼 SPÉCIALITÉ : TECHNIQUE MUSICALE</h3>
+                <p><strong>Certification Artistique série Musicale - Cycle Supérieur</strong></p>
+                <p>Formation théorico-pratique post-2ème degré pour théoriciens-compositeurs togolais, capitalisable par UE selon disponibilité/niveau/besoins pros. Solfège/harmonie avancés + accompagnement, format "Année modulaire spécialisée".</p>
+            </div>
+
+            <!-- UE1 : Théorie et accompagnement -->
+            <div class="block">
+                <h4>UE1 : MUSIQUE ENSEIGNEMENT FONDAMENTAL (360h - Théorie et accompagnement)</h4>
+                <div class="table-responsive">
+                    <table>
+                        <thead><tr><th>Module</th><th>COURS</th><th>Prérequis</th><th>Évaluation</th><th>Durée</th><th>Niveau cible</th></tr></thead>
+                        <tbody>
+                            <tr><td>UE1-A</td><td>Solfège écrit</td><td>A6 2ème degré</td><td>Dictées complexes + lecture vue orchestre (4 voix + polyrythmie)</td><td>80h</td><td><span class="niveau-badge">Théoricien supérieur</span></td></tr>
+                            <tr><td>UE1-B</td><td>Solfège oral</td><td>UE1-A</td><td>Dictées chantées + reconnaissance intervalles 12èmes</td><td>70h</td><td><span class="niveau-badge">Ear training pro</span></td></tr>
+                            <tr><td>UE1-C</td><td>Harmonie</td><td>UE1-A/B</td><td>Analyse + composition harmonie 4 parties (modulations complexes)</td><td>80h</td><td><span class="niveau-badge">Harmonicien DEM</span></td></tr>
+                            <tr><td>UE1-D</td><td>Commentaire d'œuvres</td><td>UE1-C</td><td>Analyse musicologique 10 œuvres togolaises/africaines (30p)</td><td>70h</td><td><span class="niveau-badge">Critiques musicaux</span></td></tr>
+                            <tr><td>UE1-E</td><td>Instrument d'accompagnement</td><td>UE1-C</td><td>Piano/djembé + harmonie flûte soliste (répertoire concerts)</td><td>60h</td><td><span class="niveau-badge">Accompagnateur virtuose</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- UE2 : Répertoire analytique -->
+            <div class="block">
+                <h4>UE2 : MUSIQUE ENSEIGNEMENT FONDAMENTAL (160h - Répertoire analytique)</h4>
+                <div class="table-responsive">
+                    <table>
+                        <thead><tr><th>Module</th><th>COURS</th><th>Prérequis</th><th>Évaluation</th><th>Durée</th><th>Niveau cible</th></tr></thead>
+                        <tbody>
+                            <tr><td>UE2-A</td><td>Musique contemporaine Africaine</td><td>UE1-D</td><td>Analyse 15 œuvres + commentaires high life/jazz fusion</td><td>80h</td><td><span class="niveau-badge">Analyste panafricain</span></td></tr>
+                            <tr><td>UE2-B</td><td>Musique Traditionnelle et contemporaine togolaise</td><td>UE2-A</td><td>Thèse Ewe/Akyé 40p + restitution publique conservatoire</td><td>80h</td><td><span class="niveau-badge">Expert togolais</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- UE3 : Professionnalisation théorique -->
+            <div class="block">
+                <h4>UE3 : MUSIQUE ENSEIGNEMENT TRANSVERSAL (200h - Professionnalisation théorique)</h4>
+                <div class="table-responsive">
+                    <table>
+                        <thead><tr><th>Module</th><th>COURS</th><th>Prérequis</th><th>Évaluation</th><th>Durée</th><th>Niveau cible</th></tr></thead>
+                        <tbody>
+                            <tr><td>UE3-A</td><td>Entreprenariat</td><td>UE1-C</td><td>Micro-entreprise édition partitions + 10 commandes</td><td>50h</td><td><span class="niveau-badge">Éditeur indépendant</span></td></tr>
+                            <tr><td>UE3-B</td><td>Gestion et Comptabilité</td><td>UE3-A</td><td>Bilan publication partitions + sponsoring conservatoires</td><td>50h</td><td><span class="niveau-badge">Gestionnaire culturel</span></td></tr>
+                            <tr><td>UE3-C</td><td>Stratégie de promotion</td><td>UE3-B</td><td>Catalogue 20 partitions + 5k téléchargements</td><td>50h</td><td><span class="niveau-badge">Promoteur théorique</span></td></tr>
+                            <tr><td>UE3-D</td><td>Droits d'auteur et droits voisins</td><td>UE3-C</td><td>15 partitions déposées BUBEDRA + contrats éditeurs</td><td>50h</td><td><span class="niveau-badge">Expert propriété intellectuelle</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- UE4 : Synthèse théorique -->
+            <div class="block">
+                <h4>UE4 : MUSIQUE ENSEIGNEMENT GÉNÉRAL (100h - Synthèse théorique)</h4>
+                <div class="table-responsive">
+                    <table>
+                        <thead><tr><th>Module</th><th>COURS</th><th>Prérequis</th><th>Évaluation</th><th>Durée</th><th>Niveau cible</th></tr></thead>
+                        <tbody>
+                            <tr><td>UE4-A</td><td>Méthodologie de la création</td><td>UE1+UE2</td><td>Mémoire théorique 60p + portfolio 25 analyses + 10 compositions</td><td>100h</td><td><span class="niveau-badge">Maître Technique Musicale</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 ESIG GLOBAL SUCCESS. Tous droits réservés.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
